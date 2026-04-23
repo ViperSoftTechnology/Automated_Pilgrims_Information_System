@@ -1,0 +1,124 @@
+[Root]
+Most Recent Package=BANK ACCOUNT SOFTWARE
+
+
+[Package|BANK ACCOUNT SOFTWARE|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=D:\Documents and Settings\azure\Desktop\New Folder\Package
+
+[Package|BANK ACCOUNT SOFTWARE|Configure DAO ISAMs]
+Applicable=No
+
+[Package|BANK ACCOUNT SOFTWARE|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|BANK ACCOUNT SOFTWARE|Files Found]
+
+[Package|BANK ACCOUNT SOFTWARE|Files Released]
+KIM.mdb=
+
+[Package|BANK ACCOUNT SOFTWARE|Missing Dependency Information]
+D:\WINDOWS\system32\MSSTDFMT.DLL=
+D:\Program Files\Common Files\System\ado\msado20.tlb=
+
+[Package|BANK ACCOUNT SOFTWARE|Out-of-Date Dependency Information]
+D:\WINDOWS\system32\scrrun.dll=
+
+[Package|BANK ACCOUNT SOFTWARE|Files Added]
+kim.mdb=
+H:\MINI PROJECT\KIM.mdb=
+
+[Package|BANK ACCOUNT SOFTWARE|Files Removed]
+
+[Package|BANK ACCOUNT SOFTWARE|Files In Project]
+D:\WINDOWS\system32\msvbvm60.dll=Yes
+D:\WINDOWS\system32\oleaut32.dll=Yes
+D:\WINDOWS\system32\olepro32.dll=Yes
+D:\WINDOWS\system32\asycfilt.dll=Yes
+D:\WINDOWS\system32\stdole2.tlb=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+D:\Program Files\Common Files\System\ado\msado20.tlb=Yes
+D:\WINDOWS\system32\scrrun.dll=Yes
+D:\WINDOWS\system32\msvcrt.dll=Yes
+D:\WINDOWS\system32\MSDATGRD.OCX=Yes
+D:\WINDOWS\system32\MSSTDFMT.DLL=Yes
+D:\WINDOWS\system32\COMDLG32.OCX=Yes
+D:\WINDOWS\system32\COMCTL32.OCX=Yes
+D:\WINDOWS\system32\MSBIND.DLL=Yes
+D:\Program Files\Common Files\DESIGNER\MSDERUN.DLL=Yes
+D:\WINDOWS\system32\MSDBRPTR.DLL=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+D:\WINDOWS\system32\VB6STKIT.DLL=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+H:\MINI PROJECT\Project1.exe=Yes
+H:\MINI PROJECT\KIM.mdb=Yes
+
+[Package|BANK ACCOUNT SOFTWARE|Configure Registry Files]
+Applicable=No
+
+[Package|BANK ACCOUNT SOFTWARE|Configure Remote Servers]
+Applicable=No
+
+[Package|BANK ACCOUNT SOFTWARE|Install Locations]
+D:\Documents and Settings\azure\Desktop\MINI PROJECT\Project1.exe=$(AppPath)
+D:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+D:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+D:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+D:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+D:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+D:\Program Files\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+D:\WINDOWS\system32\scrrun.dll=$(WinSysPath)
+D:\WINDOWS\system32\msvcrt.dll=$(WinSysPathSysFile)
+D:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+D:\WINDOWS\system32\MSSTDFMT.DLL=$(WinSysPath)
+D:\WINDOWS\system32\COMDLG32.OCX=$(WinSysPath)
+D:\WINDOWS\system32\COMCTL32.OCX=$(WinSysPath)
+D:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+D:\Program Files\Common Files\DESIGNER\MSDERUN.DLL=$(CommonFiles)\designer
+D:\WINDOWS\system32\MSDBRPTR.DLL=$(WinSysPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+D:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+D:\Documents and Settings\azure\Desktop\MINI PROJECT\KIM.mdb=$(AppPath)
+H:\MINI PROJECT\Project1.exe=$(AppPath)
+H:\MINI PROJECT\KIM.mdb=$(AppPath)
+
+[Package|BANK ACCOUNT SOFTWARE|Configure Shared Files]
+Applicable=Yes
+D:\Documents and Settings\azure\Desktop\MINI PROJECT\Project1.exe=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+D:\Documents and Settings\azure\Desktop\MINI PROJECT\KIM.mdb=Yes
+H:\MINI PROJECT\Project1.exe=Yes
+H:\MINI PROJECT\KIM.mdb=Yes
+
+[Package|BANK ACCOUNT SOFTWARE|Distribution]
+Type=single
+Size=
+Title=CUSTOMERS BANK ACCOUNT SOFTWARE
+
+[Package|BANK ACCOUNT SOFTWARE|IconGroups]
+Group0=CUSTOMERS BANK ACCOUNT SOFTWARE
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|BANK ACCOUNT SOFTWARE|CUSTOMERS BANK ACCOUNT SOFTWARE]
+Icon1=Project1.exe
+Title1=CUSTOMERS BANK ACCOUNT SOFTWARE
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|BANK ACCOUNT SOFTWARE|Package]
+PackageFolder=D:\Documents and Settings\azure\Desktop\New Folder\Package
+ProjectFolder=H:\MINI PROJECT
+ServerSideCab=
+File1=D:\Documents and Settings\azure\Desktop\New Folder\Package\setup.exe
+File2=D:\Documents and Settings\azure\Desktop\New Folder\Package\Setup.Lst
+File3=D:\Documents and Settings\azure\Desktop\New Folder\Package\Project1.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
